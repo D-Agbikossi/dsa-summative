@@ -1,0 +1,8 @@
+6 11
+5|1771360016|(buffer cleared - new session)
+6|1771360029|Voltage: 221 V
+7|1771360031|Freq: 50.02 Hz
+8|1771434777|Power: 1200 W
+9|1771435115|Power: 1200 W
+10|1771435896|Power: 1200 W
+CURSOR:4
